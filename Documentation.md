@@ -1,4 +1,5 @@
-# Post important email as adaptive card in a Teams chat
+| [Home](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Home) | [Documentation](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Documentation) | [Installation](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Installation) | [Modify](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Modify) |
+| ---- | ---- | ---- | ---- |
 
 ### Documentation index
 * [Requirements](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Documentation#requirements)
