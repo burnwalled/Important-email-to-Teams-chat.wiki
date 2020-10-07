@@ -32,6 +32,8 @@ Open "My flows" and click on Import.
 
 Click "Upload" and choose the ZIP-package you downloaded earlier and click "OK".
 
+![Open my flows, click import, click upload and choose zip-package](https://raw.githubusercontent.com/burnwalled/Important-email-to-Teams-chat/main/Pics/Import1.gif)
+
 Before we can import we need to create connectors for the related resources if you haven't used them earlier. We need to do this for all four connectors. If we press on the action icon button next to any resource and after that click on "Create new" a new tab will open, "Connections".
 Click on "New Connection". And in the top right corner search for Teams and at the Teams connection click the create icon (+).
 Click Create, login with your work account. Repeat this step with searching for all four connections and create them.
@@ -41,6 +43,8 @@ Connections:
 * Office 365 Users
 * Content conversion
 * Office 365 Outlook
+
+![Create connections](https://raw.githubusercontent.com/burnwalled/Important-email-to-Teams-chat/main/Pics/Import2.gif)
 
 When all four related resource connections are added we go back to the tab were the import is showing. We press on the action icon button again next to all four connections, choose your newly added connection and then click save.
 
