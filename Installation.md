@@ -8,9 +8,9 @@
 
 ### Install flow app in Teams
 
-Go to Apps. Search for flow and click add.
+In Teams client go to Apps. Search for and click on flow and click add for me.
 
-
+![Install Flow app in Teams client](https://raw.githubusercontent.com/burnwalled/Important-email-to-Teams-chat/main/Pics/InstallTeamsFlowApp.gif)
 
 ***
 
