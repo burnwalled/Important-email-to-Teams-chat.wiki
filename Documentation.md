@@ -5,7 +5,7 @@
 * [Connectors](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Documentation#connectors-used)
 * [Step 1 - Trigger](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Documentation#step-1---trigger)
 * [Step 2 - Get my profile](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Documentation#step-2---get-my-profile)
-* [Step 3 - Html to text](hhttps://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Documentation#step-3---html-to-text)
+* [Step 3 - Html to text](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Documentation#step-3---html-to-text)
 * [Step 4 - Post your adaptive card as Flow bot to a user](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Documentation#step-4---post-your-adaptive-card-as-the-flow-bot-to-a-user)
 * [Adaptive card code](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Documentation#adaptive-card-code)
 * [Adaptive card configuration](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Documentation#adaptive-card-configuration)
