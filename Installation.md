@@ -1,8 +1,8 @@
 ### Installation index
-1. Install flow app in Teams
-2. Download package
-3. Import ZIP-package to Power Automate
-4. Test flow
+1. [Install flow app in Teams](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Installation#install-flow-app-in-teams)
+2. [Download package](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Installation#download-package)
+3. [Import ZIP-Package to Power Automate](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Installation#import-zip-package-to-power-automate)
+4. [Test flow](https://github.com/burnwalled/Important-email-to-Teams-chat/wiki/Installation#test-flow)
 
 ***
 
@@ -12,7 +12,7 @@ Go to Apps. Search for flow and click add.
 
 
 
-
+***
 
 ### Download package
 
