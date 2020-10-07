@@ -290,7 +290,7 @@ Code language: JSON
     ]
 }
 ```
-![Screenshot with code inside "Post your own adaptive card..."](https://raw.githubusercontent.com/burnwalled/M365-EndUser-Automations/main/Misc/Important%20email%20to%20Teams/postadaptivecard.PNG)
+![Screenshot with code inside "Post your own adaptive card..."](https://raw.githubusercontent.com/burnwalled/Important-email-to-Teams-chat/main/Pics/postadaptivecard.PNG)
 ***
 ### Adaptive card configuration
 The card is built with multiple textblocks and action buttons. Some textblocks and buttons contains only text to display, and the others contains objects from earlier actions in our flow. 
