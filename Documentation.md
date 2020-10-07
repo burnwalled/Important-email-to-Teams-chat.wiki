@@ -26,7 +26,7 @@
 * Content conversion
 * Microsoft Teams
 
-![Connectors](https://raw.githubusercontent.com/burnwalled/M365-EndUser-Automations/main/Misc/Important%20email%20to%20Teams/connectors.PNG)
+![Connectors](https://raw.githubusercontent.com/burnwalled/Important-email-to-Teams-chat/main/Pics/connectors.PNG)
 
 ***
 
@@ -55,7 +55,7 @@ Only with attachments: No
 
 **Comment:** Flow will be triggered when a new email arrives to the inbox folder of the user who has this flow installed and the email is marked as high importance.
 
-![Screenshot of "When new email arrives (V3)"](https://raw.githubusercontent.com/burnwalled/M365-EndUser-Automations/main/Misc/Important%20email%20to%20Teams/trigger.PNG)
+![Screenshot of "When new email arrives (V3)"](https://raw.githubusercontent.com/burnwalled/Important-email-to-Teams-chat/main/Pics/trigger.PNG)
 
 ***
 
@@ -66,7 +66,7 @@ Action: Get my profile (V2)
 
 **Comment:** Loads the profile of the user running the flow which we can use in later steps. Makes it possible for us to not hardcode this flow to a specific user for easier export/imports of the flow.
 
-![Screenshot of "Get my profile (V2)"](https://raw.githubusercontent.com/burnwalled/M365-EndUser-Automations/main/Misc/Important%20email%20to%20Teams/getmyprofile.PNG)
+![Screenshot of "Get my profile (V2)"](https://raw.githubusercontent.com/burnwalled/Important-email-to-Teams-chat/main/Pics/getmyprofile.PNG)
 
 ***
 
@@ -78,7 +78,7 @@ Content: Body of the email item that triggered the flow.
 
 **Comment:** Since most of todays email comes in HTML format with this action all htlm tags are removed and the email message is in clean text and makes it easier to read the message in the next step.
 
-![Screenshot of "Html to text"](https://raw.githubusercontent.com/burnwalled/M365-EndUser-Automations/main/Misc/Important%20email%20to%20Teams/htmltotext.PNG)
+![Screenshot of "Html to text"](https://raw.githubusercontent.com/burnwalled/Important-email-to-Teams-chat/main/Pics/htmltotext.PNG)
 
 ***
 
@@ -99,7 +99,7 @@ IsAlert: No
 
 **Comment:**
 
-![Screenshot of "Post your own adaptive card..." without code in message](https://raw.githubusercontent.com/burnwalled/M365-EndUser-Automations/main/Misc/Important%20email%20to%20Teams/postadaptivecardasflowbottouser.PNG)
+![Screenshot of "Post your own adaptive card..." without code in message](https://raw.githubusercontent.com/burnwalled/Important-email-to-Teams-chat/main/Pics/postadaptivecardasflowbottouser.PNG)
 
 ***
 
@@ -318,4 +318,4 @@ Action button 1 URL: Contains URL "https://teams.microsoft.com/l/chat/0/0?users=
 
 Action button 2 URL: Contains URL "https://outlook.office.com/mail/".
 
-![Screenshot of posted adaptive card by Flow bot](https://raw.githubusercontent.com/burnwalled/M365-EndUser-Automations/main/Misc/Important%20email%20to%20Teams/postedadaptivecard.PNG)
+![Screenshot of posted adaptive card by Flow bot](https://raw.githubusercontent.com/burnwalled/Important-email-to-Teams-chat/main/Pics/postedadaptivecard.PNG)
