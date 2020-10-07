@@ -50,7 +50,7 @@ When all four related resource connections are added we go back to the tab were 
 
 You will notice that the "Import" button in the low right corner lights up when you have saved all your connections correctly, click "Import" and your new flow is complete.
 
-
+![Finishing the import](https://raw.githubusercontent.com/burnwalled/Important-email-to-Teams-chat/main/Pics/Import3.gif)
 
 ***
 
